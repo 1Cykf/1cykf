@@ -206,10 +206,10 @@
     <text x="504" y="328" class="key">› Interests</text><line x1="612" y1="324" x2="670" y2="324" class="leader" /><text x="680" y="328" class="val">Voxel Graphics, AI Agents, Open Source</text>
 
     <text x="504" y="362" class="subsec">› Projects</text>
-    <a href="https://github.com/1Cykf/CYKF._" target="_blank"><text x="514" y="386" class="proj">• CYKF._</text></a><line x1="636" y1="382" x2="670" y2="382" class="leader" /><text x="680" y="386" class="val">3D Minecraft Voxel Portfolio (Three.js)</text>
+    <a href="https://cykf-sand.vercel.app/" target="_blank"><text x="514" y="386" class="proj">• Portfolio</text></a><line x1="636" y1="382" x2="670" y2="382" class="leader" /><text x="680" y="386" class="val">CYKF._ · 3D Voxel Portfolio (Three.js)</text>
     <a href="https://github.com/1Cykf/awwaz" target="_blank"><text x="514" y="408" class="proj">• Awaaz Map</text></a><line x1="636" y1="404" x2="670" y2="404" class="leader" /><text x="680" y="408" class="val">On-Device Audio AI Women Safety PWA</text>
-    <a href="https://github.com/1Cykf/1-crore-coach" target="_blank"><text x="514" y="430" class="proj">• 1 Crore Coach</text></a><line x1="636" y1="426" x2="670" y2="426" class="leader" /><text x="680" y="430" class="val">High-Converting Masterclass Funnel</text>
-    <a href="https://github.com/1Cykf/Skillfunnel-P" target="_blank"><text x="514" y="452" class="proj">• Skillfunnel</text></a><line x1="636" y1="448" x2="670" y2="448" class="leader" /><text x="680" y="452" class="val">Responsive Dark Gradient Landing UI</text>
+    <text x="514" y="430" class="proj">• Smaran</text>
+    <text x="514" y="452" class="proj">• Smaran 2</text>
 
     <text x="504" y="486" class="subsec">› Links</text>
     <a href="https://github.com/1cykf" target="_blank"><text x="514" y="510" class="key">◈ GitHub</text><line x1="622" y1="506" x2="670" y2="506" class="leader" /><text x="680" y="510" class="linktxt">github.com/1cykf</text></a>
@@ -224,3 +224,4 @@
     <line x1="24" y1="664" x2="1156" y2="664" stroke="url(#accentGrad)" stroke-width="2.5" stroke-dasharray="18 10 8 10 26 12" stroke-linecap="round" stroke-opacity="0.7" />
   </g>
 </svg>
+
