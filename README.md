@@ -11,8 +11,8 @@
 ### `$ about_me`
 
 <table>
-  <tr>
-    <td width="58%" valign="middle">
+<tr>
+<td width="58%" valign="middle">
 
 ```json
 {
@@ -36,11 +36,11 @@
 }
 ```
 
-    </td>
-    <td width="42%" align="center" valign="middle">
-      <img src="./about_visual.svg" alt="Developer 3D Web and Audio AI Workspace" width="100%" />
-    </td>
-  </tr>
+</td>
+<td width="42%" align="center" valign="middle">
+<img src="./about_visual.svg" alt="Developer 3D Web and Audio AI Workspace" width="100%" />
+</td>
+</tr>
 </table>
 
 <div align="center">
