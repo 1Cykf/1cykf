@@ -1,16 +1,16 @@
-## Hi there 👋
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./light.svg" />
+    <img src="./dark.svg" alt="Saksham Panwar (1cykf) — Developer GitHub Profile" />
+  </picture>
+</div>
 
-<!--
-**1Cykf/1cykf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Connect
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Portfolio:** [cykf-sand.vercel.app](https://cykf-sand.vercel.app/)
+- **GitHub:** [github.com/1cykf](https://github.com/1cykf)
+- **LinkedIn:** [Saksham Panwar](https://www.linkedin.com/in/saksham-panwar-9847b3412/)
+- **Instagram:** [@cykf._](https://www.instagram.com/@cykf._)
